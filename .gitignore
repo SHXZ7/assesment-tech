@@ -1,7 +1,5 @@
-.env
 backend/.env
 frontend/.env.local
-.vscode/
 __pycache__/
 *.pyc
 
@@ -32,3 +30,4 @@ yarn-error.log*
 frontend/.vercel/
 *.tsbuildinfo
 next-env.d.ts
+config.bat
